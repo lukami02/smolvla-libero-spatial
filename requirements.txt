@@ -1,0 +1,19 @@
+# Additional packages not pre-installed (or needing explicit versions) on Kaggle
+lerobot[smolvla]
+huggingface-hub
+pyyaml>=6.0
+h5py
+pillow
+mujoco>=3.1.0,<3.3.0
+robosuite==1.4.0
+bddl==1.0.1
+imageio>=2.31.0
+imageio-ffmpeg
+easydict
+tabulate
+einops
+numpy>=1.26.4,<2.0
+
+# Note: LIBERO is cloned and installed in editable mode in notebooks/kaggle_runner.ipynb:
+#   git clone https://github.com/Lifelong-Robot-Learning/LIBERO.git
+#   pip install -e LIBERO

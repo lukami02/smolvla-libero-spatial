@@ -1,0 +1,21 @@
+# Spatial-relation prompt ablation definitions
+# Modes:
+#   - original: original instruction from the LIBERO-Spatial task
+#   - swapped:  replaced spatial relation (e.g. "between" -> "on top of")
+#   - omitted:  removed spatial relation / location reference
+
+ablations:
+  0:
+    baseline: "pick up the black bowl between the plate and the ramekin and place it on the plate"
+    swapped: "pick up the black bowl next to the ramekin and place it on the plate"
+    omitted: "pick up the black bowl and place it on the plate"
+
+  1:
+    baseline: "pick up the black bowl next to the ramekin and place it on the plate"
+    swapped: "pick up the black bowl from table center and place it on the plate"
+    omitted: "pick up the black bowl and place it on the plate"
+
+  2:
+    baseline: "pick up the black bowl from table center and place it on the plate"
+    swapped: "pick up the black bowl next to the ramekin and place it on the plate"
+    omitted: "pick up the black bowl and place it on the plate"

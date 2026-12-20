@@ -1,0 +1,36 @@
+# Data, checkpoints, and outputs
+data/
+outputs/
+checkpoints/
+logs/
+wandb/
+
+# Results (git tracks only .gitkeep)
+results/*
+!results/.gitkeep
+
+# Models and binary files
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.hdf5
+*.h5
+*.mp4
+*.gif
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
